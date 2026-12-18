@@ -11,6 +11,28 @@ To write a Python program that defines a **lambda function** which takes two arg
 ## 🧾 Program
 Add code here
 
+```python
+from math import factorial
+
+# Input number of rows
+rows = int(input("Enter the number of rows: "))
+
+# Generate Pascal's Triangle
+for i in range(rows):
+    # Print spaces for alignment
+    print(" " * (rows - i), end="")
+    
+    # Calculate and print each value
+    for j in range(i + 1):
+        print(factorial(i) // (factorial(j) * factorial(i - j)), end=" ")
+    print()
+
+```
+
 ## Output
 
+<img width="628" height="125" alt="image" src="https://github.com/user-attachments/assets/4322f2cc-cf4d-486c-85f3-5b03fd393051" />
+
+
 ## Result
+The Python program successfully takes the number of rows as input from the user and generates Pascal’s Triangle.
