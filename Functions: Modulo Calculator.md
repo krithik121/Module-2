@@ -14,16 +14,15 @@ To write a Python program that defines a function which accepts two values and r
 
 Add code Here
 ```python
-# Define the lambda function
-add = lambda a, b: a + b
-
-# Example usage
-result = add(4, 5)
-print("Sum is:", result)
+def find_modulo(a, b):
+    return a % b
+result = find_modulo(17, 5)
+print("17 % 5 =", result)
 
 ```
 
 ## Output
-<img width="266" height="48" alt="image" src="https://github.com/user-attachments/assets/50119f86-f9bb-4dbc-a2bf-5d0133c661e1" />
+<img width="147" height="35" alt="image" src="https://github.com/user-attachments/assets/ea798ce4-16c0-4e6b-83a1-50a793fcd54e" />
+
 
 ## Result
